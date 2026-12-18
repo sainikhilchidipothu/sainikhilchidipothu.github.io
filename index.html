@@ -70,7 +70,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet" />
 
   <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
   <link rel="stylesheet" href="style.css">
@@ -88,12 +88,15 @@
 
   <header class="site-header" role="banner">
     <nav class="nav" role="navigation" aria-label="Primary">
-      <a href="#home" class="nav__logo">Sai Nikhil Chidipothu</a>
+      <a href="#home" class="nav__logo" aria-label="Sai Nikhil Chidipothu, Home">
+        <span class="nav__logo-mark">SNC</span>
+        <span class="nav__logo-name">Sai Nikhil Chidipothu</span>
+      </a>
       <button class="nav__toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
       <ul class="nav__links" id="primary-menu">
         <li><a href="#home" class="nav__link active">Home</a></li>
         <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#projects" class="nav__link">Work</a></li>
         <li><a href="#skills" class="nav__link">Skills</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
       </ul>
@@ -101,136 +104,400 @@
   </header>
 
   <main id="main">
-    <section id="home" class="section hero" aria-labelledby="hero-title">
-      <h1 id="hero-title" class="hero__title">Sai Nikhil Chidipothu</h1>
-      <p class="hero__role">ML/AI Engineer</p>
-      <p class="hero__subtitle">
-        I build AI tools that can show where an answer came from, and I test them before I trust them. I'm finishing my master's in Computer Science at <span class="ucf-gold">UCF</span>, where I've also been a Graduate Teaching Assistant for machine learning and computer graphics.
-      </p>
-      <p class="hero__subtitle">I'm open to AI/ML and software engineering roles.</p>
-      <div class="hero__cta">
-        <a href="#projects" class="btn btn--primary">See projects</a>
-        <a href="https://drive.google.com/file/d/1jp8P2rCmN8wk186nQxmFUVzmKQFaZWZB/view?usp=sharing" class="btn" target="_blank" rel="noopener noreferrer" data-event="resume_click">Résumé</a>
-        <a href="#contact" class="btn">Contact</a>
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <aside class="hero__rail" aria-hidden="true">
+        <span class="hero__rail-line"></span>
+        <span class="hero__rail-text">Portfolio · 2026</span>
+      </aside>
+      <div class="cube" aria-hidden="true">
+        <div class="cube__face cube__face--front"></div>
+        <div class="cube__face cube__face--back"></div>
+        <div class="cube__face cube__face--right"></div>
+        <div class="cube__face cube__face--left"></div>
+        <div class="cube__face cube__face--top"></div>
+        <div class="cube__face cube__face--bottom"></div>
       </div>
-    </section>
 
+      <div class="hero__inner">
+        <p class="hero__eyebrow">
+          <span class="hero__status-dot" aria-hidden="true"></span>
+          Open to AI/ML and software engineering roles
+        </p>
+
+        <h1 id="hero-title" class="hero__title">
+          <span class="hero__title-line">Sai Nikhil</span>
+          <span class="hero__title-line hero__title-line--accent">Chidipothu<span class="hero__title-period">.</span></span>
+        </h1>
+
+        <div class="hero__role">
+          <span class="hero__role-mark" aria-hidden="true">/</span>
+          <span class="hero__role-text">ML/AI Engineer</span>
+        </div>
+
+        <p class="hero__subtitle">
+          I build AI tools that can show where an answer came from, and I test them before I trust them. I'm finishing my master's in Computer Science at <span class="ucf-gold">UCF</span>, where I've also been a Graduate Teaching Assistant for machine learning and computer graphics.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">
+            <span>See selected work</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1jp8P2rCmN8wk186nQxmFUVzmKQFaZWZB/view?usp=sharing" class="btn btn--ghost" target="_blank" rel="noopener noreferrer" data-event="resume_click">
+            <span>Résumé</span>
+          </a>
+          <a href="#contact" class="btn btn--quiet">
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="hero__marquee-track">
+          <span>Python</span><span>·</span>
+          <span>PyTorch</span><span>·</span>
+          <span>Hugging Face</span><span>·</span>
+          <span>RAG</span><span>·</span>
+          <span>pgvector</span><span>·</span>
+          <span>MCP</span><span>·</span>
+          <span>FastAPI</span><span>·</span>
+          <span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>MongoDB</span><span>·</span>
+          <span>Redis</span><span>·</span>
+          <span>Docker</span><span>·</span>
+          <span>AWS</span><span>·</span>
+          <span>Python</span><span>·</span>
+          <span>PyTorch</span><span>·</span>
+          <span>Hugging Face</span><span>·</span>
+          <span>RAG</span><span>·</span>
+          <span>pgvector</span><span>·</span>
+          <span>MCP</span><span>·</span>
+          <span>FastAPI</span><span>·</span>
+          <span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>MongoDB</span><span>·</span>
+          <span>Redis</span><span>·</span>
+          <span>Docker</span><span>·</span>
+          <span>AWS</span><span>·</span>
+        </div>
+      </div>
+
+    </section>
     <section id="about" class="section">
-      <h2 class="section__title">About</h2>
-      <div class="prose">
-        <p>
-          Before grad school I spent two years as a full-stack developer at JavaTpoint, shipping features and fixing what broke in production. It taught me that getting something to work once is the easy part.
-        </p>
-        <p>
-          I bring that to AI. A good demo doesn't tell you much, so I want to know how often a system is right, what it does when it's wrong, and whether someone can push it into doing something it shouldn't. I start with a simple baseline so I can tell whether the clever version helps, and I report the weak results along with the good ones.
-        </p>
-        <p>
-          At UCF I've helped graduate students debug their models and make sense of the math behind them. Explaining an idea to someone else is still the quickest way I know to find the gaps in my own understanding.
+      <header class="section__head">
+        <p class="section__eyebrow">01 / About</p>
+        <h2 class="section__title">A little about me</h2>
+      </header>
+
+      <div class="about">
+        <div class="about__copy">
+          <p>
+            Before grad school I spent two years as a full-stack developer at JavaTpoint, shipping features and fixing what broke in production. It taught me that getting something to work once is the easy part.
+          </p>
+          <p>
+            I bring that to AI. A good demo doesn't tell you much, so I want to know how often a system is right, what it does when it's wrong, and whether someone can push it into doing something it shouldn't.
+          </p>
+          <p>
+            At UCF I've helped graduate students debug their models and make sense of the math behind them. Explaining an idea to someone else is still the quickest way I know to find the gaps in my own understanding.
+          </p>
+        </div>
+
+        <div class="about__side">
+          <div class="about__panel">
+            <p class="about__panel-key">In practice</p>
+            <ul class="about__highlights">
+              <li>I build a simple baseline first, so I can tell whether the clever version helps.</li>
+              <li>I put safety rules in code, not in the prompt.</li>
+              <li>I report the weak results along with the good ones.</li>
+              <li>I write code the next person can follow, even when that person is me.</li>
+            </ul>
+          </div>
+
+          <div class="about__targeting">
+            <p class="about__targeting-key">Where I fit best</p>
+            <p class="about__targeting-val">Teams building LLM features, search and retrieval, or ML tools, who want one person to handle the model, the API, and the interface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <header class="section__head">
+        <p class="section__eyebrow">02 / Selected work</p>
+        <h2 class="section__title">Things I've built</h2>
+        <p class="section__lede">Four projects, the problem behind each one, and how I checked that it worked.</p>
+      </header>
+
+      <div class="projects">
+        <article class="project">
+          <aside class="project__snapshot" aria-label="DocChat project snapshot">
+            <div class="project__snapshot-top">
+              <span class="project__snapshot-kicker">Retrieval + LLMs</span>
+              <span class="project__snapshot-number">01</span>
+            </div>
+            <p class="project__snapshot-title">DocChat</p>
+            <p class="project__snapshot-one">PDF answers you can trace back to the sentence.</p>
+            <dl class="project__snapshot-facts">
+              <div><dt>Search</dt><dd>Vector + keyword, reranked</dd></div>
+              <div><dt>Recall@5</dt><dd>0.44 → 0.68</dd></div>
+              <div><dt>Correctness</dt><dd>58% → 76%</dd></div>
+              <div><dt>Tested on</dt><dd>40-question dev set</dd></div>
+            </dl>
+          </aside>
+
+          <div class="project__body">
+            <span class="project__ghost" aria-hidden="true">01</span>
+            <p class="project__index">Project 01</p>
+            <h3 class="project__title">DocChat · PDF Q&amp;A That Shows Its Sources</h3>
+            <p class="project__status">RAG · evaluated end to end</p>
+            <p class="project__brief">
+              Most chat-with-your-PDF tools sound just as sure when they're wrong. DocChat has to back up each answer with a quote, and it says so when it can't find one.
+            </p>
+            <ul class="project__outcomes" aria-label="Project outcomes">
+              <li><strong>The problem:</strong> a citation only helps if the source really says what the answer claims.</li>
+              <li><strong>What I built:</strong> a pipeline that searches by meaning and by keyword, merges the two lists, and reranks the best matches before the model sees them.</li>
+              <li><strong>The safeguard:</strong> each quote is checked against the source text. If none hold up, you get “not found” instead of a guess.</li>
+              <li><strong>What changed:</strong> compared with plain vector search, the right passage reached the top five far more often, and judged correctness rose from 58% to 76%.</li>
+            </ul>
+            <ul class="project__tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>pgvector</li>
+              <li>Redis</li>
+              <li>React</li>
+              <li>Docker</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project project--reverse">
+          <aside class="project__snapshot" aria-label="AskDB project snapshot">
+            <div class="project__snapshot-top">
+              <span class="project__snapshot-kicker">Agents + Databases</span>
+              <span class="project__snapshot-number">02</span>
+            </div>
+            <p class="project__snapshot-title">AskDB</p>
+            <p class="project__snapshot-one">Plain-English questions in, read-only SQL out.</p>
+            <dl class="project__snapshot-facts">
+              <div><dt>Accuracy</dt><dd>100% · 91.7% strict</dd></div>
+              <div><dt>Benchmark</dt><dd>60 questions, Gemini</dd></div>
+              <div><dt>Attacks stopped</dt><dd>55 of 55</dd></div>
+              <div><dt>Works as</dt><dd>Web app · API · MCP</dd></div>
+            </dl>
+          </aside>
+
+          <div class="project__body">
+            <span class="project__ghost" aria-hidden="true">02</span>
+            <p class="project__index">Project 02</p>
+            <h3 class="project__title">AskDB · Ask a Database in Plain English</h3>
+            <p class="project__status">LLM agent · safe by design</p>
+            <p class="project__brief">
+              Letting a language model write SQL is easy. The hard part is making sure it can't damage anything, so I designed AskDB as if the model had already been tricked.
+            </p>
+            <ul class="project__outcomes" aria-label="Project outcomes">
+              <li><strong>The problem:</strong> a prompt that says “please don't delete anything” is not a security control.</li>
+              <li><strong>What I built:</strong> an agent that reads the schema, writes a query, and uses the database's own error to fix it when it fails.</li>
+              <li><strong>The safeguard:</strong> code parses every query, checks it against allowed tables and columns, and runs it on a read-only connection.</li>
+              <li><strong>What I found:</strong> it stopped all 55 attacks in my test suite without blocking any of 60 normal questions. The strict score also counts extra columns as mistakes.</li>
+            </ul>
+            <ul class="project__tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>MCP</li>
+              <li>sqlglot</li>
+              <li>PostgreSQL</li>
+              <li>React</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project">
+          <aside class="project__snapshot" aria-label="SparseGPT project snapshot">
+            <div class="project__snapshot-top">
+              <span class="project__snapshot-kicker">LLM Efficiency</span>
+              <span class="project__snapshot-number">03</span>
+            </div>
+            <p class="project__snapshot-title">SparseGPT</p>
+            <p class="project__snapshot-one">How much of LLaMA-7B can you remove before it shows?</p>
+            <dl class="project__snapshot-facts">
+              <div><dt>Model</dt><dd>LLaMA-7B</dd></div>
+              <div><dt>Removed</dt><dd>Up to 60% of weights</dd></div>
+              <div><dt>Hardware</dt><dd>H100s via SLURM</dd></div>
+              <div><dt>Checked on</dt><dd>WikiText-2 · ARC · PIQA</dd></div>
+            </dl>
+          </aside>
+
+          <div class="project__body">
+            <span class="project__ghost" aria-hidden="true">03</span>
+            <p class="project__index">Project 03</p>
+            <h3 class="project__title">SparseGPT · Shrinking LLaMA-7B Without Retraining</h3>
+            <p class="project__status">Model compression · graduate coursework</p>
+            <p class="project__brief">
+              Large models are expensive to run, and retraining them costs even more. I used the SparseGPT method to prune LLaMA-7B in a single pass, then measured what that did to quality.
+            </p>
+            <ul class="project__outcomes" aria-label="Project outcomes">
+              <li><strong>The question:</strong> how far can you compress a model before the savings stop being worth it?</li>
+              <li><strong>What I built:</strong> a PyTorch pipeline that prunes one layer at a time and adjusts the remaining weights to make up for what was removed.</li>
+              <li><strong>Compared:</strong> free-form pruning with the 2:4 and 4:8 patterns, with and without INT4 quantization, all against the original model.</li>
+              <li><strong>How I judged it:</strong> perplexity plus zero-shot reasoning tasks, because a smaller model only counts if it still works.</li>
+            </ul>
+            <ul class="project__tags" aria-label="Technologies used">
+              <li>PyTorch</li>
+              <li>Transformers</li>
+              <li>LLaMA-7B</li>
+              <li>INT4</li>
+              <li>SLURM</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project project--reverse">
+          <aside class="project__snapshot" aria-label="QuickShow project snapshot">
+            <div class="project__snapshot-top">
+              <span class="project__snapshot-kicker">Full-Stack</span>
+              <span class="project__snapshot-number">04</span>
+            </div>
+            <p class="project__snapshot-title">QuickShow</p>
+            <p class="project__snapshot-one">Movie booking where two people never get the same seat.</p>
+            <dl class="project__snapshot-facts">
+              <div><dt>Seats</dt><dd>5-minute hold</dd></div>
+              <div><dt>Pricing</dt><dd>Recalculated on the server</dd></div>
+              <div><dt>Sign-in</dt><dd>JWT + bcrypt</dd></div>
+              <div><dt>Payments</dt><dd>Simulated</dd></div>
+            </dl>
+          </aside>
+
+          <div class="project__body">
+            <span class="project__ghost" aria-hidden="true">04</span>
+            <p class="project__index">Project 04</p>
+            <h3 class="project__title">QuickShow · Movie Ticket Booking</h3>
+            <p class="project__status">Full-stack app · React + Node</p>
+            <p class="project__brief">
+              Booking a seat looks simple until two people tap the same one at the same moment. I built QuickShow around problems like that one.
+            </p>
+            <ul class="project__outcomes" aria-label="Project outcomes">
+              <li><strong>The problem:</strong> seats are limited, checkouts get abandoned, and nothing sent by the browser can be trusted.</li>
+              <li><strong>What I built:</strong> the whole flow, from browsing and trailers to a tiered seat map, checkout, QR confirmation, and reviews.</li>
+              <li><strong>Seat conflicts:</strong> the database checks for changes on every save, so only one booking wins and the other person gets a clear message.</li>
+              <li><strong>Checkout:</strong> the server works out the price itself, and seats go back on sale if someone walks away.</li>
+            </ul>
+            <ul class="project__tags" aria-label="Technologies used">
+              <li>React</li>
+              <li>Vite</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="section">
+      <header class="section__head">
+        <p class="section__eyebrow">03 / Toolkit</p>
+        <h2 class="section__title">What I work with</h2>
+        <p class="section__lede">The tools I reach for, grouped by the job they do.</p>
+      </header>
+
+      <div class="skills">
+        <div class="skill-group">
+          <h3 class="skill-group__title">Languages</h3>
+          <ul class="skill-group__list">
+            <li>Python</li><li>Java</li><li>C</li><li>SQL</li><li>JavaScript</li><li>Bash</li><li>HTML</li><li>CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">ML &amp; AI</h3>
+          <ul class="skill-group__list">
+            <li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>OpenCV</li>
+            <li>YOLOv8</li><li>MobileNetV2</li><li>Hugging Face</li><li>Transformers</li>
+            <li>LangChain</li><li>RAG</li><li>AI Agents</li><li>MCP</li><li>Ollama</li><li>Gemini</li><li>ONNX</li><li>NLP</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Web &amp; APIs</h3>
+          <ul class="skill-group__list">
+            <li>FastAPI</li><li>Flask</li><li>REST</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li>
+            <li>Tailwind CSS</li><li>Bootstrap</li><li>Streamlit</li><li>Postman</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Cloud &amp; DevOps</h3>
+          <ul class="skill-group__list">
+            <li>AWS EC2</li><li>AWS S3</li><li>AWS RDS</li><li>AWS Lambda</li>
+            <li>Docker</li><li>Kubernetes</li><li>Kafka</li><li>Airflow</li>
+            <li>GitHub Actions</li><li>Prometheus</li><li>Grafana</li><li>Nginx</li><li>SLURM</li><li>Jenkins</li><li>CI/CD</li><li>Linux</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Data</h3>
+          <ul class="skill-group__list">
+            <li>PostgreSQL</li><li>pgvector</li><li>MongoDB</li><li>Redis</li><li>SQLite</li><li>MySQL</li><li>ChromaDB</li><li>PySpark</li>
+            <li>Pandas</li><li>NumPy</li><li>Power BI</li><li>EDA</li><li>Feature Engineering</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Graphics</h3>
+          <ul class="skill-group__list">
+            <li>OpenGL</li><li>ModernGL</li><li>Pygame</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="coursework">
+        <h3 class="coursework__title">Relevant graduate coursework</h3>
+        <p class="coursework__list">
+          Algorithms for Machine Learning · Advanced AI · Computer Vision · Computer Graphics · Computer Forensics · Foundations of Computer Security and Privacy · Current Topics in Machine Learning
         </p>
       </div>
     </section>
+    <section id="contact" class="section section--contact">
+      <header class="section__head section__head--center">
+        <p class="section__eyebrow">04 / Contact</p>
+        <h2 class="section__title">Let's talk</h2>
+        <p class="section__lede">
+          Hiring, working on something similar, or curious how one of these works? I'd like to hear from you.
+        </p>
+      </header>
 
-    <section id="projects" class="section">
-      <h2 class="section__title">Projects</h2>
+      <div class="contact contact--compact">
+        <div class="contact__primary">
+          <p class="contact__kicker">Best way to contact me</p>
+          <a href="mailto:ch.sainikhil01@gmail.com?subject=Opportunity%20to%20connect" class="contact__email-main">
+            <span>ch.sainikhil01@gmail.com</span>
+          </a>
+          <p class="contact__note">A couple of lines about what you have in mind is plenty.</p>
 
-      <article class="project">
-        <div>
-          <h3 class="project__title">DocChat</h3>
-          <p class="project__type">PDF question answering</p>
-          <dl class="project__facts">
-            <div><dt>Recall@5</dt><dd>0.44 to 0.68</dd></div>
-            <div><dt>Answer correctness</dt><dd>58% to 76%</dd></div>
-            <div><dt>Tested on</dt><dd>40-question dev set</dd></div>
-          </dl>
+          <div class="contact__actions" aria-label="Other profiles">
+            <a href="https://www.linkedin.com/in/sainikhilchidipothu/" target="_blank" rel="noopener noreferrer" class="contact__pill contact__pill--linkedin">
+              LinkedIn
+            </a>
+            <a href="https://github.com/sainikhilchidipothu" target="_blank" rel="noopener noreferrer" class="contact__pill contact__pill--github">
+              GitHub
+            </a>
+            <a href="https://drive.google.com/file/d/1jp8P2rCmN8wk186nQxmFUVzmKQFaZWZB/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="contact__pill contact__pill--resume">
+              Résumé
+            </a>
+          </div>
         </div>
-        <div class="prose">
-          <p>Most chat-with-your-PDF tools sound just as sure when they're wrong. DocChat backs up each answer with a quote and checks that quote against the source text. If nothing holds up, it tells you it couldn't find the answer.</p>
-          <p>It searches by meaning and by keyword, merges the two lists, and reranks the best matches before the model sees them. Compared with plain vector search, the right passage reached the top five far more often.</p>
-          <p class="project__stack">Python, FastAPI, pgvector, Redis, React, Docker</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div>
-          <h3 class="project__title">AskDB</h3>
-          <p class="project__type">Plain-English database queries</p>
-          <dl class="project__facts">
-            <div><dt>Accuracy (Gemini)</dt><dd>100%, or 91.7% strict</dd></div>
-            <div><dt>Benchmark</dt><dd>60 questions</dd></div>
-            <div><dt>Attacks stopped</dt><dd>55 of 55</dd></div>
-          </dl>
-        </div>
-        <div class="prose">
-          <p>Letting a language model write SQL is easy. Making sure it can't damage anything is harder, so I designed AskDB as if the model had already been tricked. Code parses every query, checks it against the allowed tables and columns, and runs it on a read-only connection.</p>
-          <p>The agent reads the schema, writes a query, and uses the database's own error message to fix it when it fails. It works as a web app, an API, and an MCP server. In testing it blocked none of 60 normal questions. The strict score also counts extra columns as mistakes.</p>
-          <p class="project__stack">Python, FastAPI, MCP, sqlglot, PostgreSQL, React</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div>
-          <h3 class="project__title">SparseGPT</h3>
-          <p class="project__type">Model compression, graduate coursework</p>
-          <dl class="project__facts">
-            <div><dt>Model</dt><dd>LLaMA-7B</dd></div>
-            <div><dt>Weights removed</dt><dd>Up to 60%</dd></div>
-            <div><dt>Hardware</dt><dd>H100s via SLURM</dd></div>
-          </dl>
-        </div>
-        <div class="prose">
-          <p>Large models are expensive to run, and retraining them costs even more. I used the SparseGPT method to prune LLaMA-7B in a single pass, one layer at a time, adjusting the remaining weights to make up for what was removed.</p>
-          <p>I compared free-form pruning with the 2:4 and 4:8 patterns, with and without INT4 quantization, against the original model. I measured perplexity on WikiText-2 and zero-shot accuracy on ARC and PIQA to see what the savings cost in quality.</p>
-          <p class="project__stack">PyTorch, Transformers, LLaMA-7B, INT4, SLURM</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div>
-          <h3 class="project__title">QuickShow</h3>
-          <p class="project__type">Movie ticket booking</p>
-          <dl class="project__facts">
-            <div><dt>Seat hold</dt><dd>5 minutes</dd></div>
-            <div><dt>Sign-in</dt><dd>JWT and bcrypt</dd></div>
-            <div><dt>Payments</dt><dd>Simulated</dd></div>
-          </dl>
-        </div>
-        <div class="prose">
-          <p>Booking a seat looks simple until two people tap the same one at the same moment. QuickShow checks for changes on every save, so only one booking goes through and the other person gets a clear message.</p>
-          <p>The server works out the price itself and ignores any amount sent by the browser. If someone abandons checkout, their seats go back on sale. The app covers browsing, trailers, a tiered seat map, checkout, QR confirmation, and reviews.</p>
-          <p class="project__stack">React, Vite, Node.js, Express, MongoDB, Tailwind CSS</p>
-        </div>
-      </article>
-    </section>
-
-    <section id="skills" class="section">
-      <h2 class="section__title">Skills</h2>
-      <dl class="skills">
-        <div><dt>Languages</dt><dd>Python, Java, C, SQL, JavaScript, Bash, HTML, CSS</dd></div>
-        <div><dt>ML &amp; AI</dt><dd>PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, YOLOv8, MobileNetV2, Hugging Face, Transformers, LangChain, RAG, AI Agents, MCP, Ollama, Gemini, ONNX, NLP</dd></div>
-        <div><dt>Web &amp; APIs</dt><dd>FastAPI, Flask, REST, React, Next.js, Node.js, Express, Tailwind CSS, Bootstrap, Streamlit, Postman</dd></div>
-        <div><dt>Cloud &amp; DevOps</dt><dd>AWS EC2, AWS S3, AWS RDS, AWS Lambda, Docker, Kubernetes, Kafka, Airflow, GitHub Actions, Prometheus, Grafana, Nginx, SLURM, Jenkins, CI/CD, Linux</dd></div>
-        <div><dt>Data</dt><dd>PostgreSQL, pgvector, MongoDB, Redis, SQLite, MySQL, ChromaDB, PySpark, Pandas, NumPy, Power BI, EDA, Feature Engineering</dd></div>
-        <div><dt>Graphics</dt><dd>OpenGL, ModernGL, Pygame</dd></div>
-        <div><dt>Graduate coursework</dt><dd>Algorithms for Machine Learning, Advanced AI, Computer Vision, Computer Graphics, Computer Forensics, Foundations of Computer Security and Privacy, Current Topics in Machine Learning</dd></div>
-      </dl>
-    </section>
-
-    <section id="contact" class="section">
-      <h2 class="section__title">Contact</h2>
-      <p>Hiring, working on something similar, or curious how one of these works? Send me an email.</p>
-      <p><a href="mailto:ch.sainikhil01@gmail.com?subject=Opportunity%20to%20connect" class="contact__email">ch.sainikhil01@gmail.com</a></p>
-      <ul class="contact__links">
-        <li><a href="https://www.linkedin.com/in/sainikhilchidipothu/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/sainikhilchidipothu" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://drive.google.com/file/d/1jp8P2rCmN8wk186nQxmFUVzmKQFaZWZB/view?usp=sharing" target="_blank" rel="noopener noreferrer">Résumé</a></li>
-      </ul>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer" role="contentinfo">
     <div class="site-footer__inner">
-      <p>© <span id="currentYear"></span> Sai Nikhil Chidipothu</p>
-      <p>Press <code>`</code> for a quick terminal</p>
+      <div class="site-footer__col">
+        <p class="site-footer__name">Sai Nikhil Chidipothu</p>
+        <p class="site-footer__copy">© <span id="currentYear"></span> · All rights reserved</p>
+      </div>
+      <div class="site-footer__col site-footer__col--end">
+        <p class="site-footer__meta">Built and maintained by hand</p>
+        <p class="site-footer__meta">Press <code>`</code> for a quick terminal</p>
+      </div>
     </div>
   </footer>
   <button class="terminal-fab" id="terminalFab" aria-label="Open command terminal" aria-haspopup="dialog" aria-expanded="false">

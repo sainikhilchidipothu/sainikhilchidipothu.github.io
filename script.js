@@ -7,6 +7,7 @@
     setCurrentYear();
     initMobileNav();
     initScrollSpy();
+    initRevealOnScroll();
     initTerminal();
   }
 
@@ -57,8 +58,6 @@
         var top = sections[i].offsetTop - headerH - 80;
         if (lastY >= top) current = sections[i].id;
       }
-      // the last section is too short to reach the top of the window
-      if (window.innerHeight + lastY >= document.documentElement.scrollHeight - 2) current = sections[sections.length - 1].id;
       navLinks.forEach(function (a) {
         a.classList.toggle('active', a.getAttribute('href') === '#' + current);
       });
@@ -74,6 +73,37 @@
     }, { passive: true });
 
     update();
+  }
+
+  function initRevealOnScroll() {
+    var targets = document.querySelectorAll(
+      '#about .about, ' +
+      '#about .section__head, ' +
+      '#projects .section__head, ' +
+      '#projects .project, ' +
+      '#skills .section__head, ' +
+      '#skills .skill-group, ' +
+      '#skills .coursework, ' +
+      '#contact .section__head, ' +
+      '#contact .contact__primary'
+    );
+    targets.forEach(function (t) { t.classList.add('reveal'); });
+
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach(function (t) { t.classList.add('is-visible'); });
+      return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+
+    targets.forEach(function (t) { io.observe(t); });
   }
 
   function initTerminal() {
@@ -141,7 +171,7 @@
                '<p><strong>AskDB</strong>: turns plain English into SQL that can only read, never write.</p>' +
                '<p><strong>SparseGPT</strong>: pruning LLaMA-7B and measuring what it costs.</p>' +
                '<p><strong>QuickShow</strong>: movie booking that never sells a seat twice.</p>' +
-               '<p>Details are in the <a href="#projects">projects section</a>.</p>';
+               '<p>Details are in the <a href="#projects">work section</a>.</p>';
       },
 
       stack: function () {
