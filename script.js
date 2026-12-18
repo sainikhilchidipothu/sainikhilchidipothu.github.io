@@ -104,7 +104,7 @@
       fab.setAttribute('aria-expanded', 'false');
       setTimeout(function () {
         if (!term.classList.contains('terminal--open')) term.hidden = true;
-      }, 150);
+      }, 320);
     }
 
     function newPrompt() {

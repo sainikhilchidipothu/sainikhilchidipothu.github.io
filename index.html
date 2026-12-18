@@ -70,7 +70,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
   <link rel="stylesheet" href="style.css">
@@ -233,12 +233,19 @@
       <p>Press <code>`</code> for a quick terminal</p>
     </div>
   </footer>
-  <button class="terminal-fab" id="terminalFab" aria-haspopup="dialog" aria-expanded="false">Terminal</button>
+  <button class="terminal-fab" id="terminalFab" aria-label="Open command terminal" aria-haspopup="dialog" aria-expanded="false">
+    <span aria-hidden="true">&gt;_</span>
+  </button>
 
   <div class="terminal" id="terminal" role="dialog" aria-modal="false" aria-labelledby="terminalTitle" hidden>
     <div class="terminal__header">
+      <div class="terminal__window-controls" aria-hidden="true">
+        <span class="terminal__dot terminal__dot--close"></span>
+        <span class="terminal__dot terminal__dot--minimize"></span>
+        <span class="terminal__dot terminal__dot--zoom"></span>
+      </div>
       <span id="terminalTitle" class="terminal__title">sai@portfolio: zsh</span>
-      <button class="terminal__close" id="terminalCloseBtn" aria-label="Close terminal">Close</button>
+      <button class="terminal__close" id="terminalCloseBtn" aria-label="Close terminal">&times;</button>
     </div>
     <div class="terminal__body" id="terminalBody">
       <p class="terminal__muted">Last login: just now</p>
