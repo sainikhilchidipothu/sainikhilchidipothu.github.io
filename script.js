@@ -165,20 +165,22 @@
       },
 
       about: function () {
-        return '<p>I\'m Sai. I build ML and software projects, mostly around applied AI, computer vision, and making models more efficient.</p>' +
-               '<p>I care about clear code, useful outputs, and being able to explain why something works, or why it does not.</p>';
+        return '<p>I\'m Sai. I build AI tools and the software around them, mostly retrieval, LLM agents, and making models cheaper to run.</p>' +
+               '<p>I spent two years as a full-stack developer before my master\'s at UCF, so I care about what happens after the demo.</p>';
       },
 
       work: function () {
-        return '<p>I\'d start with these:</p>' +
-               '<p><strong>SparseGPT</strong>: LLaMA-7B pruning experiments. Finished, measured, and written up in code. <a href="https://github.com/sainikhilchidipothu/CAP6614-Current-Topics-in-Machine-Learning" target="_blank" rel="noopener">repo</a></p>' +
-               '<p><strong>SkyEye</strong>: aerial object detection with YOLOv8, tuned for fast inference. <a href="https://github.com/UmaimaKhan01/SkyEye-Aerial-Object-Detection-using-Yolo" target="_blank" rel="noopener">repo</a></p>' +
-               '<p><strong>What-TO-DO</strong>: a small React planner I actually use to think through tasks. <a href="https://what-to-do-nu.vercel.app/" target="_blank" rel="noopener">live</a></p>';
+        return '<p>Four to look at:</p>' +
+               '<p><strong>DocChat</strong>: answers questions about PDFs and checks its own quotes.</p>' +
+               '<p><strong>AskDB</strong>: turns plain English into SQL that can only read, never write.</p>' +
+               '<p><strong>SparseGPT</strong>: pruning LLaMA-7B and measuring what it costs.</p>' +
+               '<p><strong>QuickShow</strong>: movie booking that never sells a seat twice.</p>' +
+               '<p>Details are in the <a href="#projects">work section</a>.</p>';
       },
 
       stack: function () {
-        return '<p>Usually Python for ML, React when something needs a usable interface, and Docker/AWS when I need the setup to be repeatable.</p>' +
-               '<p>Tools I come back to: PyTorch, TensorFlow/Keras, scikit-learn, YOLOv8, Hugging Face, Flask, FastAPI, React, Tailwind, PostgreSQL, Pandas, and NumPy.</p>';
+        return '<p>Usually Python and FastAPI on the back end, React on the front, Postgres for data, and Docker so it runs the same everywhere.</p>' +
+               '<p>For the AI side: PyTorch, Hugging Face, pgvector, MCP, Gemini, and Ollama.</p>';
       },
 
       contact: function () {
